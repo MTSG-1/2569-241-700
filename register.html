@@ -1,11 +1,71 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html>
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 </head>
-<body>
-    
+
+<body style="background-color: 	 #5b75d5; color:white">
+
+  <form action="https://httpbin.org/post" method="post" enctype="multipart/form-data">
+    <!-- ===== 1. ข้อมูลบัญชี ===== -->
+    <fieldset style="width: 50%; margin: 0 auto; text-align: left; background:#303338; border-radius: 12px; border-color: #1f2126;">
+      <h2 style="text-align: center;">สร้างบัญชีผู้ใช้งาน</h2>
+      <!-- label for="..." ต้องตรงกับ id ของ input คลิกที่ข้อความแล้ว cursor จะไปที่ช่อง -->
+      <p>
+      <p>
+        <label for="email">
+          อีเมล <span style="color: red;">*</span>
+        </label><br>
+        <input style="border-radius: 6px; width: 98%; height: 30px; background-color: #282b30; border-color: #1f2126;" type="email" id="email" name="email" required autocomplete="email">
+      </p>
+      <p>
+        <label for="username">
+          ชื่อที่แสดง 
+        </label><br>
+        <input style="border-radius: 6px; width: 98%; height: 30px; background-color: #282b30; border-color: #1f2126;" type="text" id="username" name="username"  required minlength="4"
+          maxlength="20" pattern="[a-zA-Z0-9_]+" title="ใช้ได้เฉพาะ a-z, 0-9 และ _ ความยาว 4-20 ตัว">
+      </p>
+      <label for="username">
+        ชื่อผู้ใช้ <span style="color: red;">*</span>
+      </label><br>
+      <input style="border-radius: 6px; width: 98%; height: 30px; background-color: #282b30; border-color: #1f2126;" type="text" id="username" name="username"  required minlength="4"
+        maxlength="20" pattern="[a-zA-Z0-9_]+" title="ใช้ได้เฉพาะ a-z, 0-9 และ _ ความยาว 4-20 ตัว">
+      </p>
+
+
+      <p>
+        <label for="password">
+          รหัสผ่าน <span style="color: red;">*</span>
+        </label><br>
+        <input style="border-radius: 6px; width: 98%; height: 30px; background-color: #282b30; border-color: #1f2126;" type="password" id="password" name="password" required minlength="8" autocomplete="new-password">
+      </p>
+
+
+      <p>
+        <label for="birthdate">
+          วันเกิด<span style="color: red;">*</span>
+        </label><br>
+        <input style="border-radius: 6px; width: 30%; height: 30px; background-color: #282b30; border-color: #1f2126; color: white;" type="number" id="birth-day" name="birth_day" placeholder="วัน" min="1" max="31">
+        <input style="border-radius: 6px; width: 33%; height: 30px; background-color: #282b30; border-color: #1f2126; color: white;" type="number" id="birth-month" name="birth_month" placeholder="เดือน" min="1" max="12">
+        <input style="border-radius: 6px; width: 30%; height: 30px; background-color: #282b30; border-color: #1f2126; color: white;" type="number" id="birth-year" name="birth_year" placeholder="ปี" min="1950" max="2010">
+      </p>
+      <p>
+      <input type="checkbox" id="accept" name="accept" value="yes" required>
+      <label for="accept">(ไม่บังคับ) ส่งอีเมลถึงฉันพร้อมการอัพเดท เคล็ดลับ และข้อเสนอพิเศษของ discord คุณสามารถยกเลิกการเลือกได้ทุกเมื่อ</label>
+    </p>
+    <p>
+      <label for="accept">เมื่อคลิก "สร้างบัญชี" แสดงว่าคุณยอมรับ <a href="#" target="_blank" style="color: #5865f2;">ข้อตกลงในการให้บริการ</a> และคุณได้อ่าน <a href="#" target="_blank" style="color: #5865f2;" >นโยบายความเป็นส่วนตัว</a> ของ discord แล้ว</label>
+    </p>
+      <p>
+        <button style="border-radius: 6px; width: 98%; height: 40px; background-color: #5865f2; border-color: #7289da; color:white; font-size: 18px;" type="submit">สร้างบัญชี</button>
+      </p>
+
+    </fieldset>
+  </form>
+
+
 </body>
+
 </html>
